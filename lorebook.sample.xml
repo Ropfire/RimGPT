@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Lorebook Version="1.0">
+  <ColonyMeta>
+    <ColonyName>Пример колонии</ColonyName>
+    <Ideology>Разумные существа</Ideology>
+    <StartDate>День 1</StartDate>
+  </ColonyMeta>
+  <StoryEntries>
+    <StoryEntry>
+      <EntryID>00000000-0000-0000-0000-000000000001</EntryID>
+      <GameDate>01.01.2026 12:00</GameDate>
+      <EventType>Поселение основано</EventType>
+      <RawLog>Первые поселенцы прибыли на место.</RawLog>
+      <ColonySnapshot>3 колониста, еда: 50, настроение: норма</ColonySnapshot>
+      <GeneratedStory>Трое смельчаков ступили на новую землю...</GeneratedStory>
+    </StoryEntry>
+  </StoryEntries>
+  <AdvisorChat>
+    <ChatMessage>
+      <Timestamp>2026-01-01T12:00:00Z</Timestamp>
+      <Role>user</Role>
+      <Content>Что нам делать дальше?</Content>
+    </ChatMessage>
+    <ChatMessage>
+      <Timestamp>2026-01-01T12:00:05Z</Timestamp>
+      <Role>assistant</Role>
+      <Content>Рекомендую начать с постройки убежища и посадки риса.</Content>
+    </ChatMessage>
+  </AdvisorChat>
+</Lorebook>

@@ -1,0 +1,14 @@
+* text=auto
+
+*.cs text diff
+*.xml text diff
+*.ps1 text diff
+*.sln text diff
+*.csproj text diff
+*.md text diff
+*.json text diff
+
+*.png binary
+*.jpg binary
+*.dll binary
+*.pdb binary
